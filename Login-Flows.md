@@ -18,3 +18,7 @@ User goes to landing page (e.g. /register)
 1. Participant tries logging into dashboard. Backend sends magic link
 2. Fails if no data in `db/users/{id}` (i.e. not checked in)
 3. If data exists, user is logged in
+
+Special cases
+- organizers' emails will be hardcoded in backend. if organizer logs in, backend will create user account for them with claim `role: organizer`
+- im thinking we manually add 'users' for judges and mentors. perhaps thru organizer view of dashboard.
